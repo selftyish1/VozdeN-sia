@@ -1,13 +1,13 @@
-# VozdeN-sia
-Site para relatos comunitários de Nísia Floresta
-DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Voz de Nísia - Fiscalização e Zeladoria Comunitária</title>
   <style>
-    :root {
+    :root 
+    
+    {
       --bg-page: #0b0b0b;
       --bg-card: #121212;
       --bg-card-hover: #171717;
@@ -25,6 +25,7 @@ DOCTYPE html>
       --radius-lg: 14px;
       --radius-md: 10px;
       --radius-pill: 9999px;
+    
     }
 
     * {
@@ -862,18 +863,12 @@ DOCTYPE html>
     .toast.show {
       opacity: 1;
       transform: translateX(-50%) translateY(0);
-    }
-  </style>
-</head>
-<body>
+    }</style></head><body>
 
-  <!-- Banner de aviso do Modo Demonstração Local -->
-  <div id="demoBanner" class="demo-banner">
-    ⚠️ <strong>Modo Demonstração Local:</strong> configure suas chaves do Supabase no código para que todos os moradores vejam os relatos uns dos outros.
-  </div>
+  <!-- Banner de aviso do Modo Demonstração Local --><div id="demoBanner" class="demo-banner">
+    ⚠️ <strong>Modo Demonstração Local:</strong> configure suas chaves do Supabase no código para que todos os moradores vejam os relatos uns dos outros.</div>
 
-  <!-- Cabeçalho fixo -->
-  <header class="navbar">
+  <!-- Cabeçalho fixo --><header class="navbar">
     <div class="navbar-inner">
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">📢</div>
@@ -886,11 +881,9 @@ DOCTYPE html>
         <span>+</span>
         <span>Fazer<br>Relato</span>
       </button>
-    </div>
-  </header>
+    </div> </header>
 
-  <!-- Seção Hero & Resumo -->
-  <section class="hero">
+  <!-- Seção Hero & Resumo --> <section class="hero">
     <div class="container">
       <h2>Fiscalize e melhore nossa cidade</h2>
       <p class="hero-desc">
@@ -911,11 +904,9 @@ DOCTYPE html>
           <div class="stat-label">Já Resolvidos</div>
         </div>
       </div>
-    </div>
-  </section>
+    </div>  </section>
 
-  <!-- Filtros -->
-  <section class="filters-section">
+  <!-- Filtros -->  <section class="filters-section">
     <div class="container">
       <div class="filters-heading">ACOMPANHAR POR SITUAÇÃO:</div>
 
@@ -949,11 +940,9 @@ DOCTYPE html>
 
         <button id="clearFiltersBtn" class="btn-clear-filters" type="button">Limpar filtros</button>
       </div>
-    </div>
-  </section>
+    </div></section>
 
-  <!-- Lista de Relatos -->
-  <main class="container">
+  <!-- Lista de Relatos --><main class="container">
     <div id="adminBar" class="admin-bar hidden">
       <span>🔓 <strong>Modo Administrador ativo</strong> — você pode alterar situações ou remover relatos.</span>
       <div class="admin-bar-actions">
@@ -962,20 +951,16 @@ DOCTYPE html>
       </div>
     </div>
 
-    <div id="feedList" class="feed-list"></div>
-  </main>
+    <div id="feedList" class="feed-list"></div></main>
 
-  <!-- Rodapé -->
-  <footer class="site-footer">
+  <!-- Rodapé --><footer class="site-footer">
     <div class="container">
       <p><strong>Voz de Nísia</strong> • Plataforma comunitária independente de cidadania.</p>
       <p>Este site não possui vínculo oficial com a Prefeitura de Nísia Floresta, CAERN ou órgãos estaduais.</p>
       <button id="openAdminModalBtn" class="btn-admin-link" type="button">🔐 Área do Admin</button>
-    </div>
-  </footer>
+    </div></footer>
 
-  <!-- Modal: Publicar Novo Relato -->
-  <div id="reportModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <!-- Modal: Publicar Novo Relato --><div id="reportModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
     <div class="modal-box">
       <div class="modal-header">
         <h3 id="reportModalTitle">Publicar Novo Relato</h3>
@@ -1037,11 +1022,9 @@ DOCTYPE html>
           <button class="btn-submit" type="submit">Enviar Relato</button>
         </div>
       </form>
-    </div>
-  </div>
+    </div> </div>
 
-  <!-- Modal: Área do Admin -->
-  <div id="adminModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+  <!-- Modal: Área do Admin --><div id="adminModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
     <div class="modal-box" style="max-width: 400px;">
       <div class="modal-header">
         <h3 id="adminModalTitle">🔐 Área do Administrador</h3>
@@ -1061,12 +1044,7 @@ DOCTYPE html>
           <button class="btn-submit" type="submit">Entrar</button>
         </div>
       </form>
-    </div>
-  </div>
-
-  <div id="toast" class="toast"></div>
-
-  <script>
+    </div></div><div id="toast" class="toast"></div><script>
     // =========================================================================
     // CONFIGURAÇÃO OPCIONAL DO SUPABASE
     // Para compartilhar os relatos entre todos os moradores em tempo real,
@@ -1651,7 +1629,4 @@ DOCTYPE html>
       return escapeHtml(str);
     }
 
-    init();
-  </script>
-</body>
-</html>
+    init();</script></body></html>
